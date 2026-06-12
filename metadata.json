@@ -1,0 +1,6 @@
+{
+  "name": "Real Estate Direct South Florida",
+  "description": "South Florida real estate brokerage led by Idania Brizuela. Serving buyers, sellers, and investors with bilingual, 5-star service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
