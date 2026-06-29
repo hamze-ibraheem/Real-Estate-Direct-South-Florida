@@ -527,6 +527,16 @@ export default function App() {
         </div>
         <div className="text-[#0D5C6B] font-bold text-center md:text-right">Expert Advice. Personal Service.</div>
       </footer>
+
+      {/* Floating Action Button */}
+      <a 
+        href="https://auroraadv.co/?tab=wizard" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50 bg-[#C9922A] text-white rounded-full w-24 h-24 flex items-center justify-center text-center p-3 font-bold text-[13px] shadow-[0_10px_25px_rgba(201,146,42,0.4)] hover:bg-[#b07f23] hover:scale-105 transition-all duration-300 leading-tight"
+      >
+        Get this website for only $999
+      </a>
     </div>
   );
 }
