@@ -75,12 +75,25 @@ export default function App() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden">
-        {/* Abstract shape for subtle Florida vibe */}
-        <div className="absolute top-0 right-0 -mr-20 -mt-20 w-[600px] h-[600px] bg-[#0D5C6B]/5 rounded-full blur-3xl -z-10 animate-pulse"></div>
-        <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-[400px] h-[400px] bg-[#C9922A]/10 rounded-full blur-3xl -z-10"></div>
+      <section className="relative pt-20 pb-28 lg:pt-32 lg:pb-40 overflow-hidden bg-[#FDFCFB]">
+        {/* Big beautiful background image regarding the business title */}
+        <div className="absolute inset-0 z-0 pointer-events-none">
+          <img 
+            src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1920&q=80" 
+            alt="Stunning modern South Florida luxury estate waterfront sunset villa" 
+            className="w-full h-full object-cover object-center"
+            referrerPolicy="no-referrer"
+          />
+          {/* Soft, warm gradient overlay to guarantee perfect text contrast and readability while keeping the villa image highly visible */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#FDFCFB]/90 via-[#FDFCFB]/65 to-transparent md:from-[#FDFCFB]/80 md:via-[#FDFCFB]/45 md:to-transparent"></div>
+          <div className="absolute inset-0 bg-[#0D5C6B]/5 mix-blend-multiply"></div>
+        </div>
         
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Abstract shape for subtle Florida vibe */}
+        <div className="absolute top-0 right-0 -mr-20 -mt-20 w-[600px] h-[600px] bg-[#0D5C6B]/5 rounded-full blur-3xl z-0 animate-pulse"></div>
+        <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-[400px] h-[400px] bg-[#C9922A]/10 rounded-full blur-3xl z-0"></div>
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
             
             {/* Hero Text */}
@@ -130,8 +143,8 @@ export default function App() {
                 <div className="flex flex-col gap-[6px] md:col-span-2">
                   <label htmlFor="intent" className="text-[11px] font-bold text-[#888]">I WANT TO...</label>
                   <div className="relative">
-                    <select id="intent" required className="w-full p-[10px] border border-[#ddd] rounded-[4px] focus:outline-none focus:border-[#C9922A] appearance-none bg-white">
-                      <option value="" disabled selected>Select an option</option>
+                    <select id="intent" required defaultValue="" className="w-full p-[10px] border border-[#ddd] rounded-[4px] focus:outline-none focus:border-[#C9922A] appearance-none bg-white">
+                      <option value="" disabled>Select an option</option>
                       <option value="buy">Buy a Home</option>
                       <option value="sell">Sell My Home</option>
                       <option value="both">Both / Investment</option>
@@ -189,13 +202,14 @@ export default function App() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1 relative">
               <div className="absolute inset-0 bg-[#0D5C6B]/5 rounded-2xl transform -rotate-3 scale-[1.02]"></div>
-              <div className="relative aspect-[4/5] bg-[#f0f4f5] rounded-2xl overflow-hidden flex items-center justify-center shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-[#e0e0e0]">
-                {/* Placeholder for Idania's Photo */}
-                <div className="text-center p-8">
-                  <Users className="h-16 w-16 text-gray-400 mx-auto mb-4" />
-                  <p className="text-gray-500 font-medium">[Idania Brizuela Photo Here]</p>
-                  <p className="text-sm text-gray-400">Professional Headshot</p>
-                </div>
+              <div className="relative aspect-[4/5] bg-[#f0f4f5] rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-[#e0e0e0]">
+                {/* Stunning luxury real estate image matching the premium business title */}
+                <img 
+                  src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" 
+                  alt="Stunning luxury South Florida property representation" 
+                  className="w-full h-full object-cover object-center"
+                  referrerPolicy="no-referrer"
+                />
               </div>
               {/* Badge Overlay */}
               <div className="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-xl border border-gray-100">
